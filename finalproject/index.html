@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PCIT — Palestinian Center for Information &amp; Technology</title>
+    <link rel="icon" href="assets/images/pcit-logo.jpg">
+    <link rel="stylesheet" href="assets/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body class="light">
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo-link">
+                    <img src="assets/images/pcit-logo.jpg" alt="PCIT Logo">
+                    <span class="logo-text">PCIT<span class="logo-dot">.</span></span>
+                </a>
+
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="join.html">Join</a></li>
+                    <li><a href="team.html">Team</a></li>
+                    <li><a href="students.html">Students</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+
+                <div class="nav-actions">
+                    <!-- 3-Stop Light / Sunset / Dark Toggle -->
+                    <div class="toggle pos-0">
+                        <span class="toggle-knob">
+                            <!-- Sun -->
+                            <svg class="glyph glyph-sun" viewBox="0 0 48 48">
+                                <defs>
+                                    <radialGradient id="sun-core" cx="40%" cy="35%" r="70%">
+                                        <stop offset="0" stop-color="#c6f7d8" />
+                                        <stop offset="1" stop-color="#1ca34d" />
+                                    </radialGradient>
+                                </defs>
+                                <g>
+                                    <g transform="rotate(0 24 24)">
+                                        <line class="ray" stroke-width="2.6" stroke-linecap="round" x1="24" y1="4"
+                                            x2="24" y2="9.5" />
+                                    </g>
+                                    <g transform="rotate(45 24 24)">
+                                        <line class="ray" stroke-width="2.6" stroke-linecap="round" x1="24" y1="4"
+                                            x2="24" y2="9.5" />
+                                    </g>
+                                    <g transform="rotate(90 24 24)">
+                                        <line class="ray" stroke-width="2.6" stroke-linecap="round" x1="24" y1="4"
+                                            x2="24" y2="9.5" />
+                                    </g>
+                                    <g transform="rotate(135 24 24)">
+                                        <line class="ray" stroke-width="2.6" stroke-linecap="round" x1="24" y1="4"
+                                            x2="24" y2="9.5" />
+                                    </g>
+                                    <g transform="rotate(180 24 24)">
+                                        <line class="ray" stroke-width="2.6" stroke-linecap="round" x1="24" y1="4"
+                                            x2="24" y2="9.5" />
+                                    </g>
+                                    <g transform="rotate(225 24 24)">
+                                        <line class="ray" stroke-width="2.6" stroke-linecap="round" x1="24" y1="4"
+                                            x2="24" y2="9.5" />
+                                    </g>
+                                    <g transform="rotate(270 24 24)">
+                                        <line class="ray" stroke-width="2.6" stroke-linecap="round" x1="24" y1="4"
+                                            x2="24" y2="9.5" />
+                                    </g>
+                                    <g transform="rotate(315 24 24)">
+                                        <line class="ray" stroke-width="2.6" stroke-linecap="round" x1="24" y1="4"
+                                            x2="24" y2="9.5" />
+                                    </g>
+                                </g>
+                                <circle cx="24" cy="24" r="9.5" fill="url(#sun-core)" />
+                            </svg>
+
+                            <!-- Sunset -->
+                            <svg class="glyph glyph-sunset" viewBox="0 0 48 48">
+                                <defs>
+                                    <radialGradient id="sunset-glow" cx="50%" cy="50%" r="50%">
+                                        <stop offset="0" stop-color="#f3c98a" stop-opacity="0.95" />
+                                        <stop offset="0.45" stop-color="#e66a63" stop-opacity="0.5" />
+                                        <stop offset="1" stop-color="#b4607e" stop-opacity="0" />
+                                    </radialGradient>
+                                    <linearGradient id="sunset-sun" x1="0" y1="0" x2="0" y2="1">
+                                        <stop offset="0" stop-color="#f6d898" />
+                                        <stop offset="1" stop-color="#e66a63" />
+                                    </linearGradient>
+                                </defs>
+                                <circle cx="24" cy="30" r="21" fill="url(#sunset-glow)" />
+                                <circle cx="24" cy="26" r="9" fill="url(#sunset-sun)" />
+                                <rect x="4" y="30" width="40" height="16" fill="#241f3e" />
+                                <line class="sunset-line" stroke-width="2" stroke-linecap="round" x1="7" y1="30" x2="41"
+                                    y2="30" />
+                                <line class="sunset-ripple" stroke-width="1.8" stroke-linecap="round" x1="14" y1="35"
+                                    x2="34" y2="35" />
+                                <line class="sunset-ripple" stroke-width="1.8" stroke-linecap="round" x1="19" y1="39.5"
+                                    x2="29" y2="39.5" />
+                            </svg>
+
+                            <!-- Moon -->
+                            <svg class="glyph glyph-moon" viewBox="0 0 48 48">
+                                <defs>
+                                    <linearGradient id="moon-fill" x1="0" y1="0" x2="1" y2="1">
+                                        <stop offset="0" stop-color="#f6f6f4" />
+                                        <stop offset="1" stop-color="#44d47a" />
+                                    </linearGradient>
+                                </defs>
+                                <g transform="translate(4 7) scale(1.5)">
+                                    <path d="M19.5 14.6A8 8 0 0 1 9.4 4.5a8 8 0 1 0 10.1 10.1Z"
+                                        fill="url(#moon-fill)" />
+                                </g>
+                                <path class="star"
+                                    d="M37 6.5Q37 10 40.5 10Q37 10 37 13.5Q37 10 33.5 10Q37 10 37 6.5Z" />
+                                <path class="star" d="M42 19Q42 21 44 21Q42 21 42 23Q42 21 40 21Q42 21 42 19Z" />
+                                <path class="star"
+                                    d="M31 17.5Q31 19 32.5 19Q31 19 31 20.5Q31 19 29.5 19Q31 19 31 17.5Z" />
+                            </svg>
+                        </span>
+
+                        <button type="button" class="toggle-stop stop-light selected" title="Light Mode">
+                            <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round">
+                                <circle cx="12" cy="12" r="4" />
+                                <path
+                                    d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" />
+                            </svg>
+                        </button>
+                        <button type="button" class="toggle-stop stop-sunset" title="Sunset Mode">
+                            <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round">
+                                <path d="M7 17a5 5 0 0 1 10 0" />
+                                <path d="M2.5 17h19M5.5 20.5h13M12 5.5V8M5.3 9.8l1.6 1.6M18.7 9.8l-1.6 1.6" />
+                            </svg>
+                        </button>
+                        <button type="button" class="toggle-stop stop-dark" title="Dark Mode">
+                            <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round">
+                                <path d="M19.5 14.6A8 8 0 0 1 9.4 4.5a8 8 0 1 0 10.1 10.1Z" />
+                            </svg>
+                        </button>
+                    </div>
+
+                    <button type="button" class="menu-btn"><i class="fas fa-bars"></i></button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main -->
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="hero-grid">
+                    <div>
+                        <span class="hero-badge"><i class="fas fa-certificate"></i> Licensed Educational Center</span>
+                        <h1>Build Your Future at <span>PCIT</span></h1>
+                        <p class="hero-ar arabic">المركز الفلسطيني للبرمجة والتطوير</p>
+                        <p>Officially licensed by the Ministry of Education and Higher Education. We specialize in
+                            practical, career-ready training across software engineering, design, media, medical skills,
+                            engineering, and business.</p>
+                        <div class="hero-buttons">
+                            <a href="courses.html" class="btn btn-accent">Explore 22 Courses</a>
+                            <a href="join.html" class="btn btn-outline">Join PCIT Now</a>
+                        </div>
+                    </div>
+
+                    <div class="hero-card">
+                        <img src="assets/images/pcit-logo.jpg" alt="PCIT Official Logo">
+                        <h3>Licensed &amp; Trusted</h3>
+                        <p class="arabic">مؤسسة تعليمية مرخصة – وزارة التربية والتعليم العالي</p>
+                        <p style="margin-top: 8px;">Hands-on mentorship from practicing engineers and trainers.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats  -->
+        <section class="stats-strip">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <h2>22+</h2>
+                        <p>Specialized Courses</p>
+                    </div>
+                    <div class="stat-card">
+                        <h2>100%</h2>
+                        <p>Practical Projects</p>
+                    </div>
+                    <div class="stat-card">
+                        <h2>4</h2>
+                        <p>Dedicated Team Members</p>
+                    </div>
+                    <div class="stat-card">
+                        <h2>15</h2>
+                        <p>Frontend Cohort Stars</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About PCIT -->
+        <section class="section">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-text">
+                        <span class="section-tag">ABOUT US</span>
+                        <h2>Palestinian Center for Information &amp; Technology</h2>
+                        <p>PCIT is a licensed educational center dedicated to training individuals in modern information
+                            technology and in-demand professional fields. From writing your first line of HTML to
+                            shipping real-world projects, our mission is simple: learn by building.</p>
+                        <p class="arabic" style="font-size: 16px; color: #1ca34d;">متخصصون في تدريب الأفراد بمجالات
+                            تكنولوجيا المعلومات</p>
+                        <ul class="about-list">
+                            <li><i class="fas fa-check-circle"></i> Officially licensed by the Ministry of Education
+                                &amp; Higher Education</li>
+                            <li><i class="fas fa-check-circle"></i> Small, interactive cohorts with direct instructor
+                                feedback</li>
+                            <li><i class="fas fa-check-circle"></i> Real portfolios and certificates upon course
+                                completion</li>
+                            <li><i class="fas fa-check-circle"></i> Courses in tech, design, media, healthcare,
+                                engineering, and law</li>
+                        </ul>
+                        <a href="team.html" class="btn btn-primary">Meet Our Team</a>
+                    </div>
+
+                    <div class="about-box">
+                        <div class="license-icon"><i class="fas fa-graduation-cap"></i></div>
+                        <h3>Start Your Journey</h3>
+                        <p style="font-size: 14px; color: #5a5873; margin-bottom: 18px;">Ready to pick a track and join
+                            the next cohort? Register on our site or through the official PCIT Google Form.</p>
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLScMBCupdYa9h5RzMJwPVJNuiZAdljIH90RIQ_uAkgjRSxrsXw/viewform?usp=header&utm_source=ig&utm_medium=social&utm_content=link_in_bio"
+                            target="_blank" class="btn btn-accent">Official Google Form</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose PCIT -->
+        <section class="section section-alt">
+            <div class="container">
+                <div class="section-title">
+                    <span class="section-tag">WHY PCIT</span>
+                    <h2>Learn Skills That Actually Matter</h2>
+                    <p>Every course is structured around hands-on practice, supportive teamwork, and real career
+                        outcomes.</p>
+                </div>
+
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fas fa-laptop-code"></i></div>
+                        <h3>Hands-On Labs</h3>
+                        <p>Build real pages, apps, designs, and projects from day one instead of memorizing slides.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+                        <h3>Expert Trainers</h3>
+                        <p>Guided by experienced instructors like Eng. Mohammed who break down tough topics clearly.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fas fa-users"></i></div>
+                        <h3>Great Community</h3>
+                        <p>Learn alongside motivated classmates who help each other grow every single lecture.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fas fa-award"></i></div>
+                        <h3>Licensed Center</h3>
+                        <p>Recognized training backed by the Ministry of Education and Higher Education.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Courses -->
+        <section class="section">
+            <div class="container">
+                <div class="section-title">
+                    <span class="section-tag">POPULAR TRACKS</span>
+                    <h2>Featured Courses</h2>
+                    <p>A quick look at some of our most loved programs. Explore all 22 courses on the Courses page.</p>
+                </div>
+
+                <div class="courses-grid">
+                    <div class="course-card">
+                        <span class="course-badge">Tech</span>
+                        <div>
+                            <div class="course-icon"><i class="fas fa-code"></i></div>
+                            <h3>فرونت اند</h3>
+                            <p class="course-en">Frontend Development</p>
+                            <p>Master HTML, CSS, responsive layouts, JavaScript DOM, and modern frameworks like Tailwind
+                                CSS.</p>
+                        </div>
+                        <div class="course-footer">
+                            <span><i class="fas fa-clock"></i> Practical Track</span>
+                            <a href="join.html">Enroll &rarr;</a>
+                        </div>
+                    </div>
+
+                    <div class="course-card">
+                        <span class="course-badge">Tech</span>
+                        <div>
+                            <div class="course-icon"><i class="fab fa-react"></i></div>
+                            <h3>رياكت جي اس</h3>
+                            <p class="course-en">React.js</p>
+                            <p>Build fast, reusable single-page applications using components, props, and interactive UI
+                                state.</p>
+                        </div>
+                        <div class="course-footer">
+                            <span><i class="fas fa-clock"></i> Practical Track</span>
+                            <a href="join.html">Enroll &rarr;</a>
+                        </div>
+                    </div>
+
+                    <div class="course-card">
+                        <span class="course-badge">Design</span>
+                        <div>
+                            <div class="course-icon"><i class="fas fa-palette"></i></div>
+                            <h3>UXUI</h3>
+                            <p class="course-en">UI/UX Design</p>
+                            <p>Design intuitive user interfaces, wireframes, and interactive prototypes that users love.
+                            </p>
+                        </div>
+                        <div class="course-footer">
+                            <span><i class="fas fa-clock"></i> Practical Track</span>
+                            <a href="join.html">Enroll &rarr;</a>
+                        </div>
+                    </div>
+
+                    <div class="course-card">
+                        <span class="course-badge">Tech</span>
+                        <div>
+                            <div class="course-icon"><i class="fas fa-robot"></i></div>
+                            <h3>دورة الهندسة البرمجية باستخدام الذكاء الاصطناعي</h3>
+                            <p class="course-en">AI Software Engineering</p>
+                            <p>Learn how to combine strong coding fundamentals with modern AI tools to build smarter
+                                software.</p>
+                        </div>
+                        <div class="course-footer">
+                            <span><i class="fas fa-clock"></i> Practical Track</span>
+                            <a href="join.html">Enroll &rarr;</a>
+                        </div>
+                    </div>
+
+                    <div class="course-card">
+                        <span class="course-badge">Design</span>
+                        <div>
+                            <div class="course-icon"><i class="fas fa-cube"></i></div>
+                            <h3>3دي بلندر</h3>
+                            <p class="course-en">3D Blender</p>
+                            <p>Create 3D models, lighting, materials, and rendered scenes from scratch inside Blender.
+                            </p>
+                        </div>
+                        <div class="course-footer">
+                            <span><i class="fas fa-clock"></i> Practical Track</span>
+                            <a href="join.html">Enroll &rarr;</a>
+                        </div>
+                    </div>
+
+                    <div class="course-card">
+                        <span class="course-badge">Business</span>
+                        <div>
+                            <div class="course-icon"><i class="fas fa-briefcase"></i></div>
+                            <h3>عمل حر (فريلانس)</h3>
+                            <p class="course-en">Freelancing Skills</p>
+                            <p>Turn your skills into income by building a winning profile, proposals, and client
+                                relationships.</p>
+                        </div>
+                        <div class="course-footer">
+                            <span><i class="fas fa-clock"></i> Practical Track</span>
+                            <a href="join.html">Enroll &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="text-align: center; margin-top: 34px;">
+                    <a href="courses.html" class="btn btn-primary">View All 22 Courses</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Accordion -->
+        <section class="section section-alt">
+            <div class="container">
+                <div class="section-title">
+                    <span class="section-tag">FAQ</span>
+                    <h2>Frequently Asked Questions</h2>
+                    <p>Everything you need to know before starting your course at PCIT.</p>
+                </div>
+
+                <div class="accordion">
+                    <div class="box">
+                        <h3 class="question"><span>Do I need prior coding experience to join?</span><i
+                                class="fas fa-chevron-down"></i></h3>
+                        <p class="answer">Not at all! Most of our tracks start from the fundamentals and guide you step
+                            by step with practical tasks every lecture.</p>
+                    </div>
+
+                    <div class="box">
+                        <h3 class="question"><span>Is PCIT officially licensed?</span><i
+                                class="fas fa-chevron-down"></i></h3>
+                        <p class="answer">Yes, PCIT is officially licensed by the Ministry of Education and Higher
+                            Education, offering certified training programs.</p>
+                    </div>
+
+                    <div class="box">
+                        <h3 class="question"><span>How do I register for a course?</span><i
+                                class="fas fa-chevron-down"></i></h3>
+                        <p class="answer">You can apply right here using our multi-step form on the Join page, or submit
+                            directly through the official PCIT Google Form.</p>
+                    </div>
+
+                    <div class="box">
+                        <h3 class="question"><span>Can I contact PCIT directly on WhatsApp or Phone?</span><i
+                                class="fas fa-chevron-down"></i></h3>
+                        <p class="answer">Of course! Call or message us at +972595767625, or head over to the Contact
+                            page to send us a message and view our map location.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="section">
+            <div class="container">
+                <div class="cta-box">
+                    <h2>Ready to Build Something Great?</h2>
+                    <p>Join our next cohort at PCIT or meet the classmates who just built this frontend course together.
+                    </p>
+                    <div class="cta-buttons">
+                        <a href="join.html" class="btn btn-white">Register Now</a>
+                        <a href="students.html" class="btn btn-outline" style="color: #fff; border-color: #fff;">Meet
+                            the Students</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>PCIT<span class="easter-dot" title="Click me 3 times..."></span></h3>
+                    <p>Palestinian Center for Information &amp; Technology. Licensed educational center dedicated to
+                        training individuals in technology, design, medical skills, and career development.</p>
+                    <div class="social-row">
+                        <a href="https://wa.me/972595767625" target="_blank" title="WhatsApp"><i
+                                class="fab fa-whatsapp"></i></a>
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLScMBCupdYa9h5RzMJwPVJNuiZAdljIH90RIQ_uAkgjRSxrsXw/viewform?usp=header&utm_source=ig&utm_medium=social&utm_content=link_in_bio"
+                            target="_blank" title="Registration Form"><i class="fas fa-file-alt"></i></a>
+                        <a href="tel:+972595767625" title="Call Us"><i class="fas fa-phone"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="courses.html">Courses</a></li>
+                        <li><a href="join.html">Join Us</a></li>
+                        <li><a href="contact.html">Contact &amp; Map</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>People</h4>
+                    <ul>
+                        <li><a href="team.html">Meet the Team</a></li>
+                        <li><a href="students.html">Meet the Students</a></li>
+                        <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScMBCupdYa9h5RzMJwPVJNuiZAdljIH90RIQ_uAkgjRSxrsXw/viewform?usp=header&utm_source=ig&utm_medium=social&utm_content=link_in_bio"
+                                target="_blank">Google Form</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +972595767625</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Gaza, Palestine</li>
+                        <li><i class="fas fa-certificate"></i> Licensed Educational Center</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>&copy; 2026 PCIT — Palestinian Center for Information &amp; Technology. All rights
+                    reserved.</span>
+                <button type="button" class="secret-trigger">psst... a little secret</button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Easter Egg -->
+    <div class="easter-overlay">
+        <div class="easter-modal">
+            <button type="button" class="easter-close"><i class="fas fa-times"></i></button>
+            <div style="font-size: 38px; color: #1ca34d; margin-bottom: 8px;"><i class="fas fa-heart"></i></div>
+            <h2>You Found the Secret Note!</h2>
+            <p>Before this final project ends, I wanted to leave a genuine thank you hidden right here in the code.</p>
+            <p><strong>To Eng. Mohammed Naji Abu Al Qomboz:</strong> Thank you for every single lecture, every laugh,
+                your patience with our bugs, and for pushing us from our very first HTML tag to building real,
+                interactive websites. We couldn't have asked for a better teacher.</p>
+            <p><strong>To all my classmates:</strong> Meeting you all genuinely made this course the best part of my
+                week. From debugging CSS together to joking through every class, thank you for the memories, support,
+                and energy.</p>
+            <div class="easter-names">
+                Moaz &bull; Tamer &bull; Mohammed Ayyad &bull; Rashad &bull; Deaa &bull; Dalia &bull; Gehad &bull; Eman
+                &bull; Lama &bull; Layan &bull; Maha &bull; Marah &bull; Shahid &bull; Soad
+            </div>
+            <p>Wishing every single one of you endless success in tech and beyond. Never stop building!</p>
+            <p class="easter-sig">— With love and gratitude, Yzn M.S Yasin</p>
+        </div>
+    </div>
+
+    <!-- Scroll to Top -->
+    <button type="button" class="top-btn"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>
